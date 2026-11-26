@@ -1138,7 +1138,7 @@
         
         <!-- Video Viewport -->
         <div class="video-viewport is-paused" id="videoViewport">
-          <video id="mainVideoPlayer" preload="metadata" playsinline poster="thumbnails/video_01_thumb.png">
+          <video id="mainVideoPlayer" preload="auto" playsinline src="videos/trustgrid_video_01.mp4" poster="thumbnails/video_01_thumb.png">
             <source id="videoSource" src="videos/trustgrid_video_01.mp4" type="video/mp4" />
             <track id="videoTrack" label="English" kind="subtitles" srclang="en" src="subtitles/video_01_subs.vtt" default />
             Your browser does not support HTML5 video playback.
@@ -1559,8 +1559,11 @@
 
       video.pause();
       video.poster = v.thumbnailUrl;
-      videoSource.src = v.mp4Url;
-      videoTrack.src = v.subtitlesUrl;
+      video.src = v.mp4Url;
+      if (videoSource) videoSource.src = v.mp4Url;
+      try {
+        if (videoTrack) videoTrack.src = v.subtitlesUrl;
+      } catch (e) {}
       video.load();
 
       activeCategory.textContent = v.category;
@@ -1579,14 +1582,29 @@
       renderVideoCards();
 
       if (autoPlay) {
-        video.play().catch(() => {});
+        const p = video.play();
+        if (p !== undefined) {
+          p.catch(() => {
+            video.muted = true;
+            updateVolumeUI();
+            video.play().catch(() => {});
+          });
+        }
       }
     }
 
     // Playback Controls Event Listeners
     function togglePlay() {
       if (video.paused || video.ended) {
-        video.play();
+        const playPromise = video.play();
+        if (playPromise !== undefined) {
+          playPromise.catch((err) => {
+            console.warn("Direct play rejected by browser autoplay policy, attempting muted fallback:", err);
+            video.muted = true;
+            updateVolumeUI();
+            video.play().catch((e) => console.error("Playback error:", e));
+          });
+        }
       } else {
         video.pause();
       }
