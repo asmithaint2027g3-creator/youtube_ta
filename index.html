@@ -1,0 +1,1749 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0" />
+  <title>TrustGrid.AI – Video Showcase | Engineering the Future of Enterprise AI</title>
+  <meta name="description" content="Official executive video showcase platform for TrustGrid.AI. Watch all three cinematic corporate technology films exploring Enterprise AI Engineering, Physical GPU Infrastructure, and Agentic Workflows." />
+  <meta name="theme-color" content="#0A192F" />
+
+  <!-- Open Graph / Meta -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="TrustGrid.AI – Video Showcase" />
+  <meta property="og:description" content="Three completed cinematic corporate technology films exploring Enterprise AI Engineering, GPU Infrastructure, and Agentic Enterprise Workflows." />
+  <meta property="og:image" content="thumbnails/video_01_thumb.png" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+
+  <style>
+    :root {
+      --bg-dark: #060D17;
+      --bg-surface: #0A192F;
+      --bg-card: rgba(15, 29, 53, 0.78);
+      --bg-card-hover: rgba(22, 43, 77, 0.88);
+      --accent-cyan: #00D4FF;
+      --accent-cyan-glow: rgba(0, 212, 255, 0.35);
+      --accent-blue: #2563EB;
+      --accent-emerald: #10B981;
+      --accent-amber: #F59E0B;
+      --border-subtle: rgba(0, 212, 255, 0.16);
+      --border-light: rgba(255, 255, 255, 0.08);
+      --text-primary: #F8FAFC;
+      --text-secondary: #94A3B8;
+      --text-muted: #64748B;
+      --radius-sm: 6px;
+      --radius-md: 12px;
+      --radius-lg: 18px;
+      --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      --font-mono: 'JetBrains Mono', monospace;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background-color: var(--bg-dark);
+      color: var(--text-primary);
+      font-family: var(--font-sans);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+      min-height: 100vh;
+    }
+
+    /* Ambient Background Gradients */
+    .ambient-glow {
+      position: fixed;
+      top: 0;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 1200px;
+      height: 600px;
+      background: radial-gradient(circle at 50% 10%, rgba(0, 212, 255, 0.08) 0%, rgba(37, 99, 235, 0.04) 40%, transparent 70%);
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    .ambient-grid {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background-image: linear-gradient(rgba(255, 255, 255, 0.02) 1px, transparent 1px),
+                        linear-gradient(90deg, rgba(255, 255, 255, 0.02) 1px, transparent 1px);
+      background-size: 60px 60px;
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    .container {
+      max-width: 1360px;
+      margin: 0 auto;
+      padding: 0 24px;
+      position: relative;
+      z-index: 1;
+    }
+
+    /* Header */
+    header {
+      padding: 24px 0;
+      border-bottom: 1px solid var(--border-light);
+      backdrop-filter: blur(12px);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(6, 13, 23, 0.85);
+    }
+
+    .nav-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .brand-wrap {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      text-decoration: none;
+    }
+
+    .brand-logo {
+      height: 38px;
+      width: auto;
+      object-fit: contain;
+    }
+
+    .brand-divider {
+      width: 1px;
+      height: 24px;
+      background: var(--border-light);
+    }
+
+    .brand-tag {
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--accent-cyan);
+      background: rgba(0, 212, 255, 0.1);
+      padding: 4px 10px;
+      border-radius: 999px;
+      border: 1px solid rgba(0, 212, 255, 0.25);
+    }
+
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+    }
+
+    .nav-link {
+      color: var(--text-secondary);
+      text-decoration: none;
+      font-size: 13px;
+      font-weight: 500;
+      transition: color 0.2s;
+    }
+
+    .nav-link:hover {
+      color: var(--text-primary);
+    }
+
+    .nav-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 8px 18px;
+      font-size: 13px;
+      font-weight: 600;
+      border-radius: var(--radius-sm);
+      text-decoration: none;
+      transition: all 0.2s;
+      background: rgba(0, 212, 255, 0.1);
+      color: var(--accent-cyan);
+      border: 1px solid rgba(0, 212, 255, 0.3);
+    }
+
+    .nav-btn:hover {
+      background: var(--accent-cyan);
+      color: var(--bg-dark);
+      box-shadow: 0 0 20px var(--accent-cyan-glow);
+    }
+
+    /* Hero Section */
+    .hero-section {
+      padding: 56px 0 36px 0;
+      text-align: center;
+    }
+
+    .hero-eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--accent-cyan);
+      margin-bottom: 16px;
+    }
+
+    .hero-eyebrow::before, .hero-eyebrow::after {
+      content: "";
+      width: 24px;
+      height: 1px;
+      background: var(--accent-cyan);
+      opacity: 0.5;
+    }
+
+    .hero-title {
+      font-size: clamp(32px, 4.5vw, 54px);
+      font-weight: 800;
+      letter-spacing: -0.03em;
+      line-height: 1.15;
+      margin-bottom: 18px;
+      background: linear-gradient(135deg, #FFFFFF 30%, #BAE6FD 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .hero-desc {
+      max-width: 820px;
+      margin: 0 auto 28px auto;
+      font-size: clamp(16px, 1.8vw, 19px);
+      color: var(--text-secondary);
+      line-height: 1.6;
+    }
+
+    .meta-pills {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 24px;
+    }
+
+    .meta-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--text-secondary);
+      background: rgba(255, 255, 255, 0.04);
+      padding: 5px 12px;
+      border-radius: 999px;
+      border: 1px solid var(--border-light);
+    }
+
+    .meta-pill-dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: var(--accent-cyan);
+    }
+
+    .meta-pill-amber .meta-pill-dot {
+      background: var(--accent-amber);
+    }
+
+    /* Main Theater Layout */
+    .theater-section {
+      margin-bottom: 64px;
+    }
+
+    .theater-container {
+      background: var(--bg-surface);
+      border-radius: var(--radius-lg);
+      border: 1px solid var(--border-subtle);
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.6), 0 0 40px rgba(0, 212, 255, 0.06);
+      overflow: hidden;
+    }
+
+    /* Video Player Wrapper */
+    .video-viewport {
+      position: relative;
+      width: 100%;
+      padding-top: 56.25%; /* 16:9 Aspect Ratio */
+      background: #000000;
+      overflow: hidden;
+    }
+
+    .video-viewport video {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    /* Custom Video Controls Overlay */
+    .player-controls {
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      background: linear-gradient(to top, rgba(6, 13, 23, 0.95) 0%, rgba(6, 13, 23, 0.6) 60%, transparent 100%);
+      padding: 30px 20px 16px 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      opacity: 0;
+      transition: opacity 0.3s ease;
+      z-index: 10;
+    }
+
+    .video-viewport:hover .player-controls,
+    .video-viewport.is-paused .player-controls,
+    .player-controls.force-visible {
+      opacity: 1;
+    }
+
+    /* Scrubber Timeline */
+    .timeline-container {
+      position: relative;
+      height: 8px;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      margin-bottom: 4px;
+    }
+
+    .timeline-track {
+      position: absolute;
+      left: 0;
+      right: 0;
+      height: 4px;
+      background: rgba(255, 255, 255, 0.2);
+      border-radius: 4px;
+      overflow: hidden;
+      transition: height 0.15s ease;
+    }
+
+    .timeline-container:hover .timeline-track {
+      height: 6px;
+    }
+
+    .timeline-loaded {
+      position: absolute;
+      left: 0;
+      top: 0;
+      bottom: 0;
+      width: 0%;
+      background: rgba(255, 255, 255, 0.35);
+      border-radius: 4px;
+    }
+
+    .timeline-progress {
+      position: absolute;
+      left: 0;
+      top: 0;
+      bottom: 0;
+      width: 0%;
+      background: linear-gradient(90deg, #00D4FF, #38BDF8);
+      border-radius: 4px;
+    }
+
+    .timeline-handle {
+      position: absolute;
+      top: 50%;
+      left: 0%;
+      transform: translate(-50%, -50%);
+      width: 14px;
+      height: 14px;
+      background: #FFFFFF;
+      border-radius: 50%;
+      box-shadow: 0 0 10px var(--accent-cyan);
+      opacity: 0;
+      transition: opacity 0.15s ease;
+      pointer-events: none;
+    }
+
+    .timeline-container:hover .timeline-handle {
+      opacity: 1;
+    }
+
+    /* Timeline Chapters Pin Markers */
+    .timeline-pin {
+      position: absolute;
+      top: -2px;
+      width: 2px;
+      height: 8px;
+      background: rgba(255, 255, 255, 0.6);
+      transform: translateX(-50%);
+      pointer-events: none;
+    }
+
+    /* Controls Bar */
+    .controls-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .controls-left, .controls-right {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .ctrl-btn {
+      background: transparent;
+      border: none;
+      color: var(--text-primary);
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      transition: all 0.2s;
+    }
+
+    .ctrl-btn:hover {
+      background: rgba(255, 255, 255, 0.15);
+      color: var(--accent-cyan);
+    }
+
+    .ctrl-btn svg {
+      width: 20px;
+      height: 20px;
+      fill: currentColor;
+    }
+
+    /* Volume Slider */
+    .volume-group {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .volume-slider {
+      width: 70px;
+      height: 4px;
+      -webkit-appearance: none;
+      appearance: none;
+      background: rgba(255, 255, 255, 0.3);
+      border-radius: 4px;
+      outline: none;
+      cursor: pointer;
+    }
+
+    .volume-slider::-webkit-slider-thumb {
+      -webkit-appearance: none;
+      appearance: none;
+      width: 12px;
+      height: 12px;
+      border-radius: 50%;
+      background: #FFFFFF;
+      box-shadow: 0 0 6px var(--accent-cyan);
+    }
+
+    /* Time Display */
+    .time-display {
+      font-family: var(--font-mono);
+      font-size: 13px;
+      color: var(--text-secondary);
+      white-space: nowrap;
+    }
+
+    .time-current {
+      color: var(--text-primary);
+      font-weight: 600;
+    }
+
+    /* Speed Select & CC Toggles */
+    .speed-select {
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid var(--border-light);
+      color: var(--text-primary);
+      font-size: 12px;
+      font-weight: 600;
+      padding: 4px 8px;
+      border-radius: var(--radius-sm);
+      cursor: pointer;
+      outline: none;
+    }
+
+    .speed-select option {
+      background: var(--bg-surface);
+      color: var(--text-primary);
+    }
+
+    .cc-toggle {
+      font-size: 11px;
+      font-weight: 700;
+      padding: 3px 8px;
+      border-radius: 4px;
+      border: 1px solid var(--border-light);
+      background: rgba(255, 255, 255, 0.08);
+      color: var(--text-secondary);
+      cursor: pointer;
+      transition: all 0.2s;
+    }
+
+    .cc-toggle.active {
+      background: var(--accent-cyan);
+      color: var(--bg-dark);
+      border-color: var(--accent-cyan);
+    }
+
+    /* Big Center Play Button Overlay */
+    .big-play-btn {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      width: 72px;
+      height: 72px;
+      border-radius: 50%;
+      background: rgba(10, 25, 47, 0.85);
+      border: 2px solid var(--accent-cyan);
+      color: var(--accent-cyan);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      backdrop-filter: blur(8px);
+      box-shadow: 0 0 30px var(--accent-cyan-glow);
+      transition: all 0.25s ease;
+      z-index: 5;
+    }
+
+    .big-play-btn svg {
+      width: 32px;
+      height: 32px;
+      margin-left: 4px;
+      fill: currentColor;
+    }
+
+    .big-play-btn:hover {
+      transform: translate(-50%, -50%) scale(1.1);
+      background: var(--accent-cyan);
+      color: var(--bg-dark);
+    }
+
+    .video-viewport.is-playing .big-play-btn {
+      opacity: 0;
+      pointer-events: none;
+    }
+
+    /* Subtitle Overlay Rendering */
+    .caption-banner {
+      position: absolute;
+      bottom: 70px;
+      left: 50%;
+      transform: translateX(-50%);
+      background: rgba(6, 13, 23, 0.88);
+      color: #FFFFFF;
+      padding: 8px 18px;
+      border-radius: 6px;
+      font-size: clamp(14px, 1.8vw, 18px);
+      font-weight: 600;
+      text-align: center;
+      max-width: 85%;
+      border: 1px solid rgba(0, 212, 255, 0.2);
+      pointer-events: none;
+      z-index: 8;
+      display: none;
+    }
+
+    .caption-banner.visible {
+      display: block;
+    }
+
+    /* Video Details Bar */
+    .video-meta-bar {
+      padding: 28px 32px;
+      border-top: 1px solid var(--border-light);
+      display: grid;
+      grid-template-columns: 1fr auto;
+      gap: 24px;
+      align-items: start;
+    }
+
+    .video-meta-info {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .meta-top-tags {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .cat-badge {
+      font-size: 11px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      padding: 4px 10px;
+      border-radius: var(--radius-sm);
+      background: rgba(0, 212, 255, 0.12);
+      color: var(--accent-cyan);
+      border: 1px solid rgba(0, 212, 255, 0.3);
+    }
+
+    .status-badge {
+      font-size: 11px;
+      font-weight: 600;
+      padding: 4px 10px;
+      border-radius: var(--radius-sm);
+      background: rgba(245, 158, 11, 0.12);
+      color: var(--accent-amber);
+      border: 1px solid rgba(245, 158, 11, 0.3);
+    }
+
+    .active-video-title {
+      font-size: clamp(22px, 2.4vw, 30px);
+      font-weight: 800;
+      line-height: 1.25;
+      letter-spacing: -0.02em;
+      color: var(--text-primary);
+    }
+
+    .active-video-desc {
+      font-size: 15px;
+      color: var(--text-secondary);
+      line-height: 1.6;
+      max-width: 920px;
+    }
+
+    .video-action-links {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      align-items: flex-end;
+    }
+
+    .action-download-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--accent-cyan);
+      color: var(--bg-dark);
+      padding: 10px 20px;
+      border-radius: var(--radius-sm);
+      font-size: 13px;
+      font-weight: 700;
+      text-decoration: none;
+      transition: all 0.2s;
+    }
+
+    .action-download-btn:hover {
+      box-shadow: 0 0 20px var(--accent-cyan-glow);
+      transform: translateY(-1px);
+    }
+
+    .secondary-asset-links {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      font-size: 12px;
+    }
+
+    .secondary-asset-link {
+      color: var(--text-secondary);
+      text-decoration: none;
+      transition: color 0.2s;
+    }
+
+    .secondary-asset-link:hover {
+      color: var(--accent-cyan);
+      text-decoration: underline;
+    }
+
+    /* Interactive Chapters Bar */
+    .chapters-wrapper {
+      padding: 20px 32px 28px 32px;
+      border-top: 1px solid var(--border-light);
+      background: rgba(6, 13, 23, 0.4);
+    }
+
+    .chapters-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 14px;
+    }
+
+    .chapters-title {
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--text-secondary);
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .chapters-list {
+      display: flex;
+      gap: 10px;
+      overflow-x: auto;
+      padding-bottom: 6px;
+      scrollbar-width: thin;
+      scrollbar-color: rgba(0, 212, 255, 0.3) transparent;
+    }
+
+    .chapter-pill {
+      flex: 0 0 auto;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      padding: 8px 14px;
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-sm);
+      cursor: pointer;
+      transition: all 0.2s;
+      text-decoration: none;
+    }
+
+    .chapter-pill:hover, .chapter-pill.active {
+      background: rgba(0, 212, 255, 0.1);
+      border-color: rgba(0, 212, 255, 0.4);
+    }
+
+    .chapter-time {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      font-weight: 600;
+      color: var(--accent-cyan);
+    }
+
+    .chapter-label {
+      font-size: 12px;
+      font-weight: 500;
+      color: var(--text-primary);
+      white-space: nowrap;
+    }
+
+    /* Featured Video Collection (Library Cards) */
+    .library-section {
+      margin-bottom: 72px;
+    }
+
+    .section-head {
+      margin-bottom: 28px;
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+    }
+
+    .section-title {
+      font-size: 24px;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      color: var(--text-primary);
+    }
+
+    .section-sub {
+      font-size: 14px;
+      color: var(--text-secondary);
+      margin-top: 4px;
+    }
+
+    .video-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+    }
+
+    .video-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      cursor: pointer;
+      transition: all 0.25s ease;
+      display: flex;
+      flex-direction: column;
+      position: relative;
+    }
+
+    .video-card:hover {
+      background: var(--bg-card-hover);
+      border-color: var(--border-subtle);
+      transform: translateY(-4px);
+      box-shadow: 0 16px 36px rgba(0, 0, 0, 0.4), 0 0 24px rgba(0, 212, 255, 0.08);
+    }
+
+    .video-card.is-active {
+      border-color: var(--accent-cyan);
+      box-shadow: 0 0 24px var(--accent-cyan-glow);
+    }
+
+    .card-thumb-wrap {
+      position: relative;
+      width: 100%;
+      padding-top: 56.25%;
+      background: #000;
+      overflow: hidden;
+    }
+
+    .card-thumb-img {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.4s ease;
+    }
+
+    .video-card:hover .card-thumb-img {
+      transform: scale(1.04);
+    }
+
+    .card-duration-badge {
+      position: absolute;
+      bottom: 10px;
+      right: 10px;
+      background: rgba(6, 13, 23, 0.88);
+      color: #FFFFFF;
+      font-family: var(--font-mono);
+      font-size: 11px;
+      font-weight: 600;
+      padding: 3px 8px;
+      border-radius: 4px;
+      backdrop-filter: blur(4px);
+      border: 1px solid rgba(255, 255, 255, 0.15);
+    }
+
+    .card-now-playing-badge {
+      position: absolute;
+      top: 10px;
+      left: 10px;
+      background: var(--accent-cyan);
+      color: var(--bg-dark);
+      font-size: 10px;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      padding: 4px 10px;
+      border-radius: 4px;
+      display: none;
+      align-items: center;
+      gap: 5px;
+    }
+
+    .video-card.is-active .card-now-playing-badge {
+      display: inline-flex;
+    }
+
+    .equalizer-icon {
+      display: flex;
+      align-items: flex-end;
+      gap: 2px;
+      height: 10px;
+    }
+
+    .eq-bar {
+      width: 2px;
+      background: var(--bg-dark);
+      animation: eq 0.8s infinite ease-in-out alternate;
+    }
+
+    .eq-bar:nth-child(1) { height: 4px; animation-delay: 0.1s; }
+    .eq-bar:nth-child(2) { height: 10px; animation-delay: 0.3s; }
+    .eq-bar:nth-child(3) { height: 6px; animation-delay: 0.2s; }
+
+    @keyframes eq {
+      0% { height: 3px; }
+      100% { height: 10px; }
+    }
+
+    .card-content {
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+    }
+
+    .card-meta-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 8px;
+    }
+
+    .card-cat {
+      font-size: 11px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--accent-cyan);
+    }
+
+    .card-order {
+      font-size: 11px;
+      font-family: var(--font-mono);
+      color: var(--text-muted);
+    }
+
+    .card-title {
+      font-size: 17px;
+      font-weight: 700;
+      color: var(--text-primary);
+      line-height: 1.35;
+      margin-bottom: 10px;
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+
+    .card-desc {
+      font-size: 13px;
+      color: var(--text-secondary);
+      line-height: 1.5;
+      margin-bottom: 18px;
+      flex: 1;
+      display: -webkit-box;
+      -webkit-line-clamp: 3;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+
+    .card-footer {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding-top: 14px;
+      border-top: 1px solid var(--border-light);
+    }
+
+    .card-cta {
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--accent-cyan);
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .video-card:hover .card-cta svg {
+      transform: translateX(4px);
+    }
+
+    .card-cta svg {
+      width: 14px;
+      height: 14px;
+      transition: transform 0.2s;
+    }
+
+    /* Specifications & QA Section */
+    .specs-section {
+      margin-bottom: 72px;
+      background: var(--bg-surface);
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-md);
+      padding: 32px;
+    }
+
+    .specs-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 20px;
+      margin-top: 24px;
+    }
+
+    .spec-item {
+      background: rgba(255, 255, 255, 0.02);
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-sm);
+      padding: 16px;
+    }
+
+    .spec-label {
+      font-size: 11px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--text-muted);
+      margin-bottom: 6px;
+    }
+
+    .spec-value {
+      font-size: 16px;
+      font-weight: 700;
+      color: var(--text-primary);
+      font-family: var(--font-mono);
+    }
+
+    .spec-sub {
+      font-size: 12px;
+      color: var(--text-secondary);
+      margin-top: 4px;
+    }
+
+    /* YouTube Architecture Documentation */
+    .arch-section {
+      margin-bottom: 72px;
+      border: 1px solid var(--border-subtle);
+      background: linear-gradient(135deg, rgba(10, 25, 47, 0.8) 0%, rgba(6, 13, 23, 0.9) 100%);
+      border-radius: var(--radius-md);
+      padding: 32px;
+    }
+
+    .code-preview {
+      background: #020C1B;
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-sm);
+      padding: 18px;
+      font-family: var(--font-mono);
+      font-size: 12px;
+      color: #93C5FD;
+      overflow-x: auto;
+      margin-top: 16px;
+      line-height: 1.6;
+    }
+
+    /* Footer */
+    footer {
+      border-top: 1px solid var(--border-light);
+      padding: 48px 0;
+      color: var(--text-secondary);
+      font-size: 13px;
+    }
+
+    .footer-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 20px;
+    }
+
+    .footer-left {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+    }
+
+    /* Responsive Queries */
+    @media (max-width: 1024px) {
+      .video-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      .specs-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      .video-meta-bar {
+        grid-template-columns: 1fr;
+      }
+      .video-action-links {
+        align-items: flex-start;
+      }
+    }
+
+    @media (max-width: 640px) {
+      .video-grid {
+        grid-template-columns: 1fr;
+      }
+      .specs-grid {
+        grid-template-columns: 1fr;
+      }
+      .hero-title {
+        font-size: 30px;
+      }
+      .hero-desc {
+        font-size: 15px;
+      }
+      .controls-bar {
+        gap: 8px;
+      }
+      .volume-slider {
+        width: 50px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="ambient-glow"></div>
+  <div class="ambient-grid"></div>
+
+  <!-- Navigation -->
+  <header>
+    <div class="container">
+      <div class="nav-inner">
+        <a href="https://trustgrid.ai/" target="_blank" class="brand-wrap">
+          <img src="assets/trustgrid-logo.png" alt="TrustGrid.AI" class="brand-logo" />
+          <div class="brand-divider"></div>
+          <span class="brand-tag">Video Showcase</span>
+        </a>
+
+        <div class="nav-actions">
+          <a href="https://trustgrid.ai/solutions/ai-infrastructure/" target="_blank" class="nav-link">AI Infrastructure</a>
+          <a href="https://trustgrid.ai/solutions/ai-agentic-factory/" target="_blank" class="nav-link">Agentic Factory</a>
+          <a href="https://trustgrid.ai/book-ai-diagnostic/" target="_blank" class="nav-btn">
+            <span>Book AI Diagnostic</span>
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero-section">
+    <div class="container">
+      <div class="hero-eyebrow">Executive Screening Room</div>
+      <h1 class="hero-title">Engineering the Future of Enterprise AI</h1>
+      <p class="hero-desc">Discover how TrustGrid.AI approaches enterprise AI through intelligent infrastructure, autonomous operations and trusted business transformation.</p>
+
+      <div class="meta-pills">
+        <div class="meta-pill">
+          <span class="meta-pill-dot"></span>
+          <span>3 Production Master Films</span>
+        </div>
+        <div class="meta-pill">
+          <span class="meta-pill-dot"></span>
+          <span>1080p Full HD • 30 FPS Master</span>
+        </div>
+        <div class="meta-pill">
+          <span class="meta-pill-dot"></span>
+          <span>Broadcast Stereo 48 kHz</span>
+        </div>
+        <div class="meta-pill meta-pill-amber">
+          <span class="meta-pill-dot"></span>
+          <span>Review Version (Pre-YouTube Publication)</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Cinema Theater -->
+  <section class="theater-section">
+    <div class="container">
+      <div class="theater-container">
+        
+        <!-- Video Viewport -->
+        <div class="video-viewport is-paused" id="videoViewport">
+          <video id="mainVideoPlayer" preload="metadata" playsinline poster="thumbnails/video_01_thumb.png">
+            <source id="videoSource" src="videos/trustgrid_video_01.mp4" type="video/mp4" />
+            <track id="videoTrack" label="English" kind="subtitles" srclang="en" src="subtitles/video_01_subs.vtt" default />
+            Your browser does not support HTML5 video playback.
+          </video>
+
+          <!-- Big Center Play Button -->
+          <button class="big-play-btn" id="bigPlayBtn" aria-label="Play Video">
+            <svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+          </button>
+
+          <!-- Captions Overlay -->
+          <div class="caption-banner" id="captionBanner"></div>
+
+          <!-- Custom Player Controls -->
+          <div class="player-controls" id="playerControls">
+            
+            <!-- Timeline Scrubber -->
+            <div class="timeline-container" id="timelineContainer">
+              <div class="timeline-track">
+                <div class="timeline-loaded" id="timelineLoaded"></div>
+                <div class="timeline-progress" id="timelineProgress"></div>
+              </div>
+              <div class="timeline-handle" id="timelineHandle"></div>
+              <div id="timelinePinsContainer"></div>
+            </div>
+
+            <!-- Controls Row -->
+            <div class="controls-bar">
+              <div class="controls-left">
+                <!-- Play/Pause -->
+                <button class="ctrl-btn" id="playPauseBtn" aria-label="Play or Pause">
+                  <svg id="playIcon" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+                  <svg id="pauseIcon" viewBox="0 0 24 24" style="display:none;"><path d="M6 19h4V5H6v14zm8-14v14h4V5h-4z"/></svg>
+                </button>
+
+                <!-- Volume -->
+                <div class="volume-group">
+                  <button class="ctrl-btn" id="volumeBtn" aria-label="Mute or Unmute">
+                    <svg id="volHighIcon" viewBox="0 0 24 24"><path d="M3 9v6h4l5 5V4L7 9H3zm13.5 3c0-1.77-1.02-3.29-2.5-4.03v8.05c1.48-.73 2.5-2.25 2.5-4.02zM14 3.23v2.06c2.89.86 5 3.54 5 6.71s-2.11 5.85-5 6.71v2.06c4.01-.91 7-4.49 7-8.77s-2.99-7.86-7-8.77z"/></svg>
+                    <svg id="volMuteIcon" viewBox="0 0 24 24" style="display:none;"><path d="M16.5 12c0-1.77-1.02-3.29-2.5-4.03v2.21l2.45 2.45c.03-.2.05-.41.05-.63zm2.5 0c0 .94-.2 1.82-.54 2.64l1.51 1.51C20.63 14.91 21 13.5 21 12c0-4.28-2.99-7.86-7-8.77v2.06c2.89.86 5 3.54 5 6.71zM4.27 3L3 4.27 7.73 9H3v6h4l5 5v-6.73l4.25 4.25c-.67.52-1.42.93-2.25 1.18v2.06c1.38-.31 2.63-.95 3.69-1.81L19.73 21 21 19.73l-9-9L4.27 3zM12 4L9.91 6.09 12 8.18V4z"/></svg>
+                  </button>
+                  <input type="range" class="volume-slider" id="volumeSlider" min="0" max="1" step="0.05" value="1" aria-label="Volume Slider" />
+                </div>
+
+                <!-- Time -->
+                <div class="time-display">
+                  <span class="time-current" id="timeCurrent">00:00</span> / <span id="timeDuration">03:54</span>
+                </div>
+              </div>
+
+              <div class="controls-right">
+                <!-- Speed -->
+                <select class="speed-select" id="speedSelect" aria-label="Playback Speed">
+                  <option value="0.75">0.75x</option>
+                  <option value="1" selected>1.0x</option>
+                  <option value="1.25">1.25x</option>
+                  <option value="1.5">1.5x</option>
+                  <option value="2">2.0x</option>
+                </select>
+
+                <!-- Subtitles Toggle -->
+                <button class="cc-toggle active" id="ccToggle" aria-label="Toggle Subtitles">CC</button>
+
+                <!-- Fullscreen -->
+                <button class="ctrl-btn" id="fullscreenBtn" aria-label="Toggle Fullscreen">
+                  <svg viewBox="0 0 24 24"><path d="M7 14H5v5h5v-2H7v-3zm-2-4h2V7h3V5H5v5zm12 7h-3v2h5v-5h-2v3zM14 5v2h3v3h2V5h-5z"/></svg>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Video Meta & Action Links -->
+        <div class="video-meta-bar">
+          <div class="video-meta-info">
+            <div class="meta-top-tags">
+              <span class="cat-badge" id="activeCategory">Company Introduction</span>
+              <span class="status-badge" id="activeStatus">Review Version</span>
+              <span style="font-size:12px; font-family:var(--font-mono); color:var(--text-muted);" id="activeDuration">03:54</span>
+            </div>
+            <h2 class="active-video-title" id="activeTitle">Beyond AI Models: How TrustGrid.AI Engineers Enterprise AI</h2>
+            <p class="active-video-desc" id="activeDescription">Introduce TrustGrid.AI, its enterprise AI engineering approach and its key solution areas.</p>
+          </div>
+
+          <div class="video-action-links">
+            <a href="videos/trustgrid_video_01.mp4" download class="action-download-btn" id="downloadMasterBtn">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"/></svg>
+              <span>Download Master MP4</span>
+            </a>
+            <div class="secondary-asset-links">
+              <a href="subtitles/video_01_subs.srt" download class="secondary-asset-link" id="subtitlesLink">Subtitles (.srt)</a>
+              <span>•</span>
+              <span style="color:var(--text-muted);">1920×1080 Full HD</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Interactive Chapters Row -->
+        <div class="chapters-wrapper">
+          <div class="chapters-header">
+            <div class="chapters-title">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 6h16M4 12h16M4 18h7"/></svg>
+              <span>Interactive Storyboard Chapters</span>
+            </div>
+            <span style="font-size:11px; color:var(--text-muted);">Click chapter to jump</span>
+          </div>
+          <div class="chapters-list" id="chaptersList">
+            <!-- Dynamically populated via JS -->
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Video Library Grid -->
+  <section class="library-section">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <h2 class="section-title">Complete Video Collection</h2>
+          <p class="section-sub">Select any corporate film below to switch playback instantly in the cinema viewer.</p>
+        </div>
+      </div>
+
+      <div class="video-grid" id="videoGrid">
+        <!-- Rendered via JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Technical Specs & Quality Assurance -->
+  <section class="container">
+    <div class="specs-section">
+      <h3 style="font-size:18px; font-weight:700; color:var(--text-primary); margin-bottom:4px;">Technical Broadcast Specifications & Quality Audit</h3>
+      <p style="font-size:13px; color:var(--text-secondary);">All three films were produced under strict corporate documentary guidelines and verified via ffprobe against broadcast television and streaming standards.</p>
+      
+      <div class="specs-grid">
+        <div class="spec-item">
+          <div class="spec-label">Resolution & Aspect Ratio</div>
+          <div class="spec-value">1920 × 1080</div>
+          <div class="spec-sub">16:9 Landscape Full HD</div>
+        </div>
+        <div class="spec-item">
+          <div class="spec-label">Frame Rate & Scanning</div>
+          <div class="spec-value">30.00 FPS</div>
+          <div class="spec-sub">Constant Frame Rate Progressive</div>
+        </div>
+        <div class="spec-item">
+          <div class="spec-label">Audio Master Track</div>
+          <div class="spec-value">48 kHz Stereo</div>
+          <div class="spec-sub">AAC 320 kbps / EBU R128 Compliant</div>
+        </div>
+        <div class="spec-item">
+          <div class="spec-label">Visual Differentiation</div>
+          <div class="spec-value">100% Unique</div>
+          <div class="spec-sub">Zero Duplicate Footage Across Films</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Future YouTube Architecture Documentation -->
+  <section class="container">
+    <div class="arch-section">
+      <div style="display:flex; align-items:center; gap:8px; margin-bottom:8px;">
+        <span style="font-size:11px; font-weight:700; text-transform:uppercase; letter-spacing:0.1em; color:var(--accent-cyan);">Architecture Note</span>
+      </div>
+      <h3 style="font-size:18px; font-weight:700; color:var(--text-primary); margin-bottom:8px;">Future YouTube Publication Integration</h3>
+      <p style="font-size:13px; color:var(--text-secondary); line-height:1.6;">
+        The video showcase platform is architected with a decoupled data model. While currently running the verified MP4 review masters, switching to official YouTube publication after approval requires only changing <code style="color:var(--accent-cyan); background:rgba(255,255,255,0.06); padding:2px 6px; border-radius:4px;">sourceType: "youtube"</code> and setting the approved <code style="color:var(--accent-cyan); background:rgba(255,255,255,0.06); padding:2px 6px; border-radius:4px;">youtubeId</code>. The player seamlessly pivots from native HTML5 video to YouTube’s responsive API player with zero layout disruption.
+      </p>
+
+      <div class="code-preview">
+// Example: Switching from Review Version to Official YouTube Stream
+{
+  id: "video_01",
+  title: "Beyond AI Models: How TrustGrid.AI Engineers Enterprise AI",
+  status: "Published",             // Updated from "Review Version"
+  sourceType: "youtube",           // Updated from "mp4"
+  youtubeId: "dQw4w9WgXcQ",       // Official YouTube Video ID
+  mp4Url: "videos/trustgrid_video_01.mp4", // Kept as direct download fallback
+  ...
+}
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-left">
+          <img src="assets/trustgrid-logo.png" alt="TrustGrid.AI" style="height:28px;" />
+          <span style="font-size:12px; color:var(--text-muted);">© 2026 TrustGrid.AI. All rights reserved. Confidential Executive Review.</span>
+        </div>
+        <div style="display:flex; gap:20px;">
+          <a href="https://trustgrid.ai/" target="_blank" class="nav-link">Main Website</a>
+          <a href="https://trustgrid.ai/solutions/ai-infrastructure/" target="_blank" class="nav-link">AI Infrastructure</a>
+          <a href="https://trustgrid.ai/solutions/ai-agentic-factory/" target="_blank" class="nav-link">Agentic Enterprise</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // -------------------------------------------------------------
+    // VIDEO LIBRARY DATA MODEL (Decoupled & YouTube-Ready)
+    // -------------------------------------------------------------
+    const VIDEOS_DATA = [
+      {
+        id: "video_01",
+        title: "Beyond AI Models: How TrustGrid.AI Engineers Enterprise AI",
+        category: "Company Introduction",
+        description: "Introduce TrustGrid.AI, its enterprise AI engineering approach and its key solution areas. This corporate film unpacks why generative models alone cannot transform business operations without sovereign data infrastructure, governance, and deterministic execution.",
+        duration: "03:54",
+        durationSeconds: 234.94,
+        status: "Review Version",
+        sourceType: "mp4",
+        mp4Url: "videos/trustgrid_video_01.mp4",
+        youtubeId: null,
+        thumbnailUrl: "thumbnails/video_01_thumb.png",
+        subtitlesUrl: "subtitles/video_01_subs.vtt",
+        srtUrl: "subtitles/video_01_subs.srt",
+        chapters: [
+          { time: 0, label: "The Enterprise AI Reality", timestamp: "00:00" },
+          { time: 27, label: "Beyond the Model", timestamp: "00:27" },
+          { time: 58, label: "The TrustGrid AI Factory", timestamp: "00:58" },
+          { time: 88, label: "Sovereign Infrastructure", timestamp: "01:28" },
+          { time: 118, label: "Real-World Enterprise Impact", timestamp: "01:58" },
+          { time: 160, label: "Engineering Architecture", timestamp: "02:40" },
+          { time: 202, label: "The Autonomous Future", timestamp: "03:22" }
+        ]
+      },
+      {
+        id: "video_02",
+        title: "Building the AI Factory: GPU Infrastructure, Data Centers and High-Performance Networking",
+        category: "AI Infrastructure",
+        description: "Explore the infrastructure, compute, networking and engineering foundations that support enterprise AI. A deep-dive technology documentary examining GPU cluster topologies, 100 kW+ liquid cooling physics, RoCEv2 optical fabrics, and turnkey DBOT delivery.",
+        duration: "03:54",
+        durationSeconds: 234.67,
+        status: "Review Version",
+        sourceType: "mp4",
+        mp4Url: "videos/trustgrid_video_02.mp4",
+        youtubeId: null,
+        thumbnailUrl: "thumbnails/video_02_thumb.png",
+        subtitlesUrl: "subtitles/video_02_subs.vtt",
+        srtUrl: "subtitles/video_02_subs.srt",
+        chapters: [
+          { time: 0, label: "The Modern AI Factory", timestamp: "00:00" },
+          { time: 30, label: "Compute & GPU Clusters", timestamp: "00:30" },
+          { time: 60, label: "Data Center Engineering", timestamp: "01:00" },
+          { time: 90, label: "Liquid Cooling Physics", timestamp: "01:30" },
+          { time: 120, label: "High-Performance Optical Fabric", timestamp: "02:00" },
+          { time: 160, label: "Turnkey DBOT Deployment", timestamp: "02:40" },
+          { time: 200, label: "Engineering Future Compute", timestamp: "03:20" }
+        ]
+      },
+      {
+        id: "video_03",
+        title: "From Manual Workflows to Autonomous Enterprises: The Power of Agentic AI",
+        category: "Agentic Enterprise",
+        description: "Understand how AI agents can coordinate enterprise workflows and support intelligent business operations. Follows an end-to-end procurement journey demonstrating DAG multi-agent swarms, parallel invoice verification, evidentiary dossiers, and Human-in-the-Loop governance.",
+        duration: "03:55",
+        durationSeconds: 235.13,
+        status: "Review Version",
+        sourceType: "mp4",
+        mp4Url: "videos/trustgrid_video_03.mp4",
+        youtubeId: null,
+        thumbnailUrl: "thumbnails/video_03_thumb.png",
+        subtitlesUrl: "subtitles/video_03_subs.vtt",
+        srtUrl: "subtitles/video_03_subs.srt",
+        chapters: [
+          { time: 0, label: "The Manual Workflow Problem", timestamp: "00:00" },
+          { time: 29, label: "Limits of Traditional Automation", timestamp: "00:29" },
+          { time: 59, label: "Introducing Agentic AI", timestamp: "00:59" },
+          { time: 87, label: "Multi-Agent Procurement Swarm", timestamp: "01:27" },
+          { time: 127, label: "Real Enterprise Applications", timestamp: "02:07" },
+          { time: 163, label: "TrustGrid.AI Agentic Factory", timestamp: "02:43" },
+          { time: 202, label: "The Autonomous Enterprise", timestamp: "03:22" }
+        ]
+      }
+    ];
+
+    // State
+    let currentVideoIndex = 0;
+    let subtitlesEnabled = true;
+
+    // Elements
+    const video = document.getElementById("mainVideoPlayer");
+    const videoSource = document.getElementById("videoSource");
+    const videoTrack = document.getElementById("videoTrack");
+    const videoViewport = document.getElementById("videoViewport");
+    const bigPlayBtn = document.getElementById("bigPlayBtn");
+    const playPauseBtn = document.getElementById("playPauseBtn");
+    const playIcon = document.getElementById("playIcon");
+    const pauseIcon = document.getElementById("pauseIcon");
+    const volumeBtn = document.getElementById("volumeBtn");
+    const volHighIcon = document.getElementById("volHighIcon");
+    const volMuteIcon = document.getElementById("volMuteIcon");
+    const volumeSlider = document.getElementById("volumeSlider");
+    const timeCurrent = document.getElementById("timeCurrent");
+    const timeDuration = document.getElementById("timeDuration");
+    const timelineContainer = document.getElementById("timelineContainer");
+    const timelineLoaded = document.getElementById("timelineLoaded");
+    const timelineProgress = document.getElementById("timelineProgress");
+    const timelineHandle = document.getElementById("timelineHandle");
+    const timelinePinsContainer = document.getElementById("timelinePinsContainer");
+    const speedSelect = document.getElementById("speedSelect");
+    const ccToggle = document.getElementById("ccToggle");
+    const fullscreenBtn = document.getElementById("fullscreenBtn");
+    const captionBanner = document.getElementById("captionBanner");
+
+    const activeCategory = document.getElementById("activeCategory");
+    const activeStatus = document.getElementById("activeStatus");
+    const activeDuration = document.getElementById("activeDuration");
+    const activeTitle = document.getElementById("activeTitle");
+    const activeDescription = document.getElementById("activeDescription");
+    const downloadMasterBtn = document.getElementById("downloadMasterBtn");
+    const subtitlesLink = document.getElementById("subtitlesLink");
+    const chaptersList = document.getElementById("chaptersList");
+    const videoGrid = document.getElementById("videoGrid");
+
+    // Format seconds to mm:ss
+    function formatTime(seconds) {
+      if (isNaN(seconds)) return "00:00";
+      const m = Math.floor(seconds / 60);
+      const s = Math.floor(seconds % 60);
+      return `${m < 10 ? '0' : ''}${m}:${s < 10 ? '0' : ''}${s}`;
+    }
+
+    // Render Chapters
+    function renderChapters(videoData) {
+      chaptersList.innerHTML = "";
+      timelinePinsContainer.innerHTML = "";
+
+      videoData.chapters.forEach((chap, idx) => {
+        // Timeline Pin Marker
+        const pin = document.createElement("div");
+        pin.className = "timeline-pin";
+        const pct = (chap.time / videoData.durationSeconds) * 100;
+        pin.style.left = `${pct}%`;
+        timelinePinsContainer.appendChild(pin);
+
+        // Chapter Pill Button
+        const pill = document.createElement("button");
+        pill.className = `chapter-pill ${idx === 0 ? 'active' : ''}`;
+        pill.innerHTML = `<span class="chapter-time">${chap.timestamp}</span><span class="chapter-label">${chap.label}</span>`;
+        pill.addEventListener("click", () => {
+          video.currentTime = chap.time;
+          video.play();
+          updateActiveChapterPills(chap.time);
+        });
+        chaptersList.appendChild(pill);
+      });
+    }
+
+    function updateActiveChapterPills(currentTime) {
+      const v = VIDEOS_DATA[currentVideoIndex];
+      let activeIdx = 0;
+      for (let i = 0; i < v.chapters.length; i++) {
+        if (currentTime >= v.chapters[i].time) {
+          activeIdx = i;
+        }
+      }
+      const pills = chaptersList.querySelectorAll(".chapter-pill");
+      pills.forEach((p, idx) => {
+        if (idx === activeIdx) p.classList.add("active");
+        else p.classList.remove("active");
+      });
+    }
+
+    // Render Video Grid Cards
+    function renderVideoCards() {
+      videoGrid.innerHTML = "";
+      VIDEOS_DATA.forEach((item, index) => {
+        const card = document.createElement("div");
+        card.className = `video-card ${index === currentVideoIndex ? 'is-active' : ''}`;
+        card.innerHTML = `
+          <div class="card-thumb-wrap">
+            <img src="${item.thumbnailUrl}" alt="${item.title}" class="card-thumb-img" loading="lazy" />
+            <div class="card-duration-badge">${item.duration}</div>
+            <div class="card-now-playing-badge">
+              <div class="equalizer-icon"><div class="eq-bar"></div><div class="eq-bar"></div><div class="eq-bar"></div></div>
+              <span>Now Playing</span>
+            </div>
+          </div>
+          <div class="card-content">
+            <div class="card-meta-row">
+              <span class="card-cat">${item.category}</span>
+              <span class="card-order">Film 0${index + 1}</span>
+            </div>
+            <h3 class="card-title">${item.title}</h3>
+            <p class="card-desc">${item.description}</p>
+            <div class="card-footer">
+              <span style="font-size:11px; color:var(--text-muted);">${item.status}</span>
+              <div class="card-cta">
+                <span>${index === currentVideoIndex ? 'Playing' : 'Watch Film'}</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+              </div>
+            </div>
+          </div>
+        `;
+
+        card.addEventListener("click", () => {
+          if (currentVideoIndex !== index) {
+            loadVideo(index, true);
+          }
+        });
+        videoGrid.appendChild(card);
+      });
+    }
+
+    // Load Video
+    function loadVideo(index, autoPlay = false) {
+      currentVideoIndex = index;
+      const v = VIDEOS_DATA[index];
+
+      video.pause();
+      video.poster = v.thumbnailUrl;
+      videoSource.src = v.mp4Url;
+      videoTrack.src = v.subtitlesUrl;
+      video.load();
+
+      activeCategory.textContent = v.category;
+      activeStatus.textContent = v.status;
+      activeDuration.textContent = v.duration;
+      activeTitle.textContent = v.title;
+      activeDescription.textContent = v.description;
+      downloadMasterBtn.href = v.mp4Url;
+      subtitlesLink.href = v.srtUrl;
+      timeDuration.textContent = v.duration;
+      timeCurrent.textContent = "00:00";
+      timelineProgress.style.width = "0%";
+      timelineHandle.style.left = "0%";
+
+      renderChapters(v);
+      renderVideoCards();
+
+      if (autoPlay) {
+        video.play().catch(() => {});
+      }
+    }
+
+    // Playback Controls Event Listeners
+    function togglePlay() {
+      if (video.paused || video.ended) {
+        video.play();
+      } else {
+        video.pause();
+      }
+    }
+
+    bigPlayBtn.addEventListener("click", togglePlay);
+    playPauseBtn.addEventListener("click", togglePlay);
+    video.addEventListener("click", togglePlay);
+
+    video.addEventListener("play", () => {
+      videoViewport.classList.remove("is-paused");
+      videoViewport.classList.add("is-playing");
+      playIcon.style.display = "none";
+      pauseIcon.style.display = "block";
+    });
+
+    video.addEventListener("pause", () => {
+      videoViewport.classList.remove("is-playing");
+      videoViewport.classList.add("is-paused");
+      playIcon.style.display = "block";
+      pauseIcon.style.display = "none";
+    });
+
+    video.addEventListener("timeupdate", () => {
+      const cur = video.currentTime;
+      const dur = video.duration || VIDEOS_DATA[currentVideoIndex].durationSeconds;
+      timeCurrent.textContent = formatTime(cur);
+      
+      const pct = (cur / dur) * 100;
+      timelineProgress.style.width = `${pct}%`;
+      timelineHandle.style.left = `${pct}%`;
+
+      updateActiveChapterPills(cur);
+    });
+
+    video.addEventListener("progress", () => {
+      if (video.buffered.length > 0) {
+        const bufferedEnd = video.buffered.end(video.buffered.length - 1);
+        const dur = video.duration || 1;
+        timelineLoaded.style.width = `${(bufferedEnd / dur) * 100}%`;
+      }
+    });
+
+    // Timeline Scrubbing
+    function scrub(e) {
+      const rect = timelineContainer.getBoundingClientRect();
+      const pos = Math.max(0, Math.min(1, (e.clientX - rect.left) / rect.width));
+      const dur = video.duration || VIDEOS_DATA[currentVideoIndex].durationSeconds;
+      video.currentTime = pos * dur;
+    }
+
+    let isScrubbing = false;
+    timelineContainer.addEventListener("mousedown", (e) => {
+      isScrubbing = true;
+      scrub(e);
+    });
+
+    window.addEventListener("mousemove", (e) => {
+      if (isScrubbing) scrub(e);
+    });
+
+    window.addEventListener("mouseup", () => {
+      if (isScrubbing) isScrubbing = false;
+    });
+
+    // Volume & Mute
+    volumeSlider.addEventListener("input", (e) => {
+      video.volume = e.target.value;
+      video.muted = (video.volume === 0);
+      updateVolumeUI();
+    });
+
+    volumeBtn.addEventListener("click", () => {
+      video.muted = !video.muted;
+      updateVolumeUI();
+    });
+
+    function updateVolumeUI() {
+      if (video.muted || video.volume === 0) {
+        volHighIcon.style.display = "none";
+        volMuteIcon.style.display = "block";
+      } else {
+        volHighIcon.style.display = "block";
+        volMuteIcon.style.display = "none";
+      }
+    }
+
+    // Speed Select
+    speedSelect.addEventListener("change", (e) => {
+      video.playbackRate = parseFloat(e.target.value);
+    });
+
+    // Subtitles Toggle
+    ccToggle.addEventListener("click", () => {
+      subtitlesEnabled = !subtitlesEnabled;
+      ccToggle.classList.toggle("active", subtitlesEnabled);
+      const textTracks = video.textTracks;
+      if (textTracks && textTracks[0]) {
+        textTracks[0].mode = subtitlesEnabled ? "showing" : "hidden";
+      }
+    });
+
+    // Listen to subtitle cues and render cleanly in custom caption banner
+    if (video.textTracks && video.textTracks[0]) {
+      video.textTracks[0].oncuechange = function() {
+        if (!subtitlesEnabled) {
+          captionBanner.classList.remove("visible");
+          return;
+        }
+        const activeCues = this.activeCues;
+        if (activeCues && activeCues.length > 0) {
+          captionBanner.textContent = activeCues[0].text;
+          captionBanner.classList.add("visible");
+        } else {
+          captionBanner.classList.remove("visible");
+        }
+      };
+    }
+
+    // Fullscreen
+    fullscreenBtn.addEventListener("click", () => {
+      if (!document.fullscreenElement) {
+        videoViewport.requestFullscreen().catch(() => {});
+      } else {
+        document.exitFullscreen().catch(() => {});
+      }
+    });
+
+    // Keyboard Shortcuts
+    window.addEventListener("keydown", (e) => {
+      if (["INPUT", "SELECT", "TEXTAREA"].includes(document.activeElement.tagName)) return;
+      if (e.code === "Space") {
+        e.preventDefault();
+        togglePlay();
+      } else if (e.code === "KeyM") {
+        video.muted = !video.muted;
+        updateVolumeUI();
+      } else if (e.code === "KeyF") {
+        if (!document.fullscreenElement) videoViewport.requestFullscreen().catch(() => {});
+        else document.exitFullscreen().catch(() => {});
+      } else if (e.code === "ArrowRight") {
+        video.currentTime = Math.min(video.duration, video.currentTime + 5);
+      } else if (e.code === "ArrowLeft") {
+        video.currentTime = Math.max(0, video.currentTime - 5);
+      } else if (e.code === "ArrowUp") {
+        video.volume = Math.min(1, video.volume + 0.05);
+        volumeSlider.value = video.volume;
+        updateVolumeUI();
+      } else if (e.code === "ArrowDown") {
+        video.volume = Math.max(0, video.volume - 0.05);
+        volumeSlider.value = video.volume;
+        updateVolumeUI();
+      }
+    });
+
+    // Initial load
+    loadVideo(0, false);
+  </script>
+</body>
+</html>
